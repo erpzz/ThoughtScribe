@@ -38,8 +38,8 @@ ThoughtScribe is a multi-functional tool designed to boost productivity and supp
 
 #### 1. **Clone the Repository**
 ```bash
-git clone https://github.com/yourusername/thoughtscribe.git
-cd thoughtscribe
+git clone https://github.com/erpzz/ThoughtScribe.git
+cd ThoughtScribe
 ```
 
 #### 2. **Create a Virtual Environment**
